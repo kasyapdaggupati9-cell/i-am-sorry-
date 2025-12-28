@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sorry</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- START SCREEN -->
+  <div id="start" class="screen">
+    <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a" alt="Dog and Tiger">
+    <p>Sometimes even a dog and a tiger<br>just need a quiet moment.</p>
+    <button onclick="enterSite()">Enter</button>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div id="main" class="screen hidden">
+    <h2>Sorry, Roshni (Dogier)</h2>
+
+    <p class="letter">
+      I’m sorry.<br>
+      Not a long explanation — just a real one.<br><br>
+
+      I blocked you when I was angry,<br>
+      and instead of talking, I chose silence.<br>
+      That wasn’t fair to you.<br><br>
+
+      You didn’t deserve to feel pushed away<br>
+      or shut out like that.<br><br>
+
+      <strong>sorry 🖤</strong>
+    </p>
+
+    <div class="buttons">
+      <button onclick="okClicked()">OK</button>
+      <button id="angryBtn" onmouseover="moveButton()">No, I am still angry on you</button>
+    </div>
+
+    <p id="response"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
